@@ -1,0 +1,11 @@
+{
+  "name": "Gemini Code Assist Setup",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Google.geminicodeassist"
+      ]
+    }
+  }
+}
